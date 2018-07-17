@@ -1,4 +1,4 @@
-Welcome to the Golden_Knight wiki!
+# Welcome to the Golden_Knight wiki!
 
 
 ### Progress videos
