@@ -5,7 +5,7 @@
 
 ### Progress videos
 
-https://youtu.be/zn-j1Ve5DmE
+
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/zn-j1Ve5DmE.jpg)](http://www.youtube.com/watch?v=zn-j1Ve5DmE "Attack animations, background music")
 
