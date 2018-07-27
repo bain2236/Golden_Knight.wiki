@@ -4,7 +4,6 @@
 
 
 ### Progress videos
-KBQBVsogj1Y
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/KBQBVsogj1Y/0.jpg)](http://www.youtube.com/watch?v=KBQBVsogj1Y "enemy factory")
 
