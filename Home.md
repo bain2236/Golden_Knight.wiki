@@ -5,6 +5,9 @@
 
 ### Progress videos
 
+G_kKkn3CU8k
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/G_kKkn3CU8k/0.jpg)](http://www.youtube.com/watch?v=G_kKkn3CU8k "enemy factory")
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/KBQBVsogj1Y/0.jpg)](http://www.youtube.com/watch?v=KBQBVsogj1Y "enemy factory")
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/zn-j1Ve5DmE/0.jpg)](http://www.youtube.com/watch?v=zn-j1Ve5DmE "attack animations and background music")
