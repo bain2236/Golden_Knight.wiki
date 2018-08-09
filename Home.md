@@ -5,6 +5,9 @@
 
 ### Progress videos
 
+v=_YXY7eVgvhM
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/v=_YXY7eVgvhM-4/0.jpg)](http://www.youtube.com/watch?v=_YXY7eVgvhM "game over")
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/nGu5mxH8c-4/0.jpg)](http://www.youtube.com/watch?v=nGu5mxH8c-4 "big enemies, basic collisions")
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/G_kKkn3CU8k/0.jpg)](http://www.youtube.com/watch?v=G_kKkn3CU8k "enemy factory")
